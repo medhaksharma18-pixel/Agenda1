@@ -1,0 +1,13 @@
+function showAgenda(agendaType) {
+    // Hide all agenda sections
+    const sections = document.querySelectorAll('.agenda-section');
+    sections.forEach(section => {
+        section.classList.add('hidden');
+    });
+
+    // Show the selected agenda section
+    const selectedSection = document.getElementById(`agenda-${agendaType}`);
+    if (selectedSection) {
+        selectedSection.classList.remove('hidden');
+    }
+}

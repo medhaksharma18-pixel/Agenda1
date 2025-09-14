@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Agenda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="agenda-container">
+        <h1>Meeting Agenda</h1>
+
+        <div class="controls">
+            <button onclick="showAgenda('all')">Show All</button>
+            <button onclick="showAgenda('today')">Today's Topics</button>
+            <button onclick="showAgenda('future')">Future Topics</button>
+        </div>
+
+        <div id="agenda-all" class="agenda-section">
+            <h2>All Agenda Items</h2>
+            <ul>
+                <li data-status="today">Topic 1: Project Kick-off</li>
+                <li data-status="future">Topic 2: Q3 Marketing Strategy</li>
+                <li data-status="today">Topic 3: Budget Review</li>
+                <li data-status="future">Topic 4: Team Building Activities</li>
+            </ul>
+        </div>
+
+        <div id="agenda-today" class="agenda-section hidden">
+            <h2>Today's Topics</h2>
+            <ul>
+                <li data-status="today">Topic 1: Project Kick-off</li>
+                <li data-status="today">Topic 3: Budget Review</li>
+            </ul>
+        </div>
+
+        <div id="agenda-future" class="agenda-section hidden">
+            <h2>Future Topics</h2>
+            <ul>
+                <li data-status="future">Topic 2: Q3 Marketing Strategy</li>
+                <li data-status="future">Topic 4: Team Building Activities</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
